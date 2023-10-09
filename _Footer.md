@@ -1,0 +1,1 @@
+[Whalepass.gg](https://whalepass.gg) -- [Twitter|X](https://twitter.com/whalepass_gg) -- [Linkedin](https://www.linkedin.com/company/whalepass/) -- [Discord](https://discord.gg/8pSp26Pu9j)
