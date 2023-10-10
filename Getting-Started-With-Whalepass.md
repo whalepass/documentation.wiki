@@ -21,25 +21,27 @@ Your API key can easily be found in your developer dashboard inside the API Key 
 
 Must be added as a header `X-API-KEY`
 
-> [!WARNING]
-> Please be sure to only use this API key in the backend of your game
+| ⚠️ Warning                                                         |
+|--------------------------------------------------------------------|
+| Please be sure to only use this API key in the backend of your game|
+
 
 
 ## Subscribing A Player
 
 Request:
-```
+```http
 POST https://api.whalepass.gg/subscription
 {
-  "playerId": "string", # Can be supplied by the game
-  "battlepassId": "string" # Can be found in the dashboard
+  "playerId": "string", 
+  "battlepassId": "string" 
 }
 ```
 Response:
-```
+```http
 {
   "id": "string",
-  "externalPlayerId": "string", # whalepass reference to this player
+  "externalPlayerId": "string", 
   "gameId": "string",
   "createdAt": "2023-10-10T16:45:33.757Z",
   "updatedAt": "2023-10-10T16:45:33.757Z"
@@ -48,7 +50,7 @@ Response:
 
 # Incrementing A Player's Experience Points
 
-```
+```http
 POST https://api.whalepass.gg/players/{playerId}/progress/exp
 {
   "playerId": "string",
