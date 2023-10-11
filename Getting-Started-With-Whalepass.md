@@ -37,7 +37,7 @@ POST https://api.whalepass.gg/subscription
   "battlepassId": "string" 
 }
 ```
-Response:
+Expected Response:
 ```http
 {
   "id": "string",
@@ -50,11 +50,127 @@ Response:
 
 # Incrementing A Player's Experience Points
 
+Request:
 ```http
 POST https://api.whalepass.gg/players/{playerId}/progress/exp
 {
-  "playerId": "string",
   "battlepassId": "string",
-  "currentExp": 0
+  "additionalExp": 0
 }
 ```
+
+> Expected response: 200 OK
+
+# Completing A Challenge For A Player
+
+Request:
+```http
+POST https://api.whalepass.gg/players/{playerId}/progress/challenge
+{
+  "battlepassId": "string",
+  "challengeId": "string"
+}
+```
+
+> Expected response: 200 OK
+
+# Getting Player's Progress
+
+Request:
+```http
+GET https://api.whalepass.gg/players/{playerId}/progress
+```
+
+Expected Response:
+```http
+{
+  "player": {
+    "id": "string",
+    "externalPlayerId": "string",
+    "gameId": "string",
+    "createdAt": "2023-10-11T18:05:29.609Z",
+    "updatedAt": "2023-10-11T18:05:29.610Z"
+  },
+  "battlepassProgress": [
+    {
+      "battlepassId": "string",
+      "currentExp": 0,
+      "lastCompletedLevel": 0,
+      "levels": [
+        {
+          "id": "string",
+          "battlepassId": "string",
+          "level": 0,
+          "expRequired": 0,
+          "status": true,
+          "freeTierRewards": [
+            {
+              "id": "string",
+              "gameId": "string",
+              "battlepassId": "string",
+              "tokenId": "string",
+              "amount": 0,
+              "amountInDecimal": 0,
+              "createdAt": "2023-10-11T18:05:29.610Z",
+              "updatedAt": "2023-10-11T18:05:29.610Z"
+            }
+          ],
+          "premiumTierRewards": [
+            {
+              "id": "string",
+              "gameId": "string",
+              "battlepassId": "string",
+              "tokenId": "string",
+              "amount": 0,
+              "amountInDecimal": 0,
+              "createdAt": "2023-10-11T18:05:29.610Z",
+              "updatedAt": "2023-10-11T18:05:29.610Z"
+            }
+          ],
+          "completed": true
+        }
+      ],
+      "challenges": [
+        {
+          "id": "string",
+          "battlepassId": "string",
+          "name": "string",
+          "startDate": "2023-10-11T18:05:29.610Z",
+          "endDate": "2023-10-11T18:05:29.610Z",
+          "status": true,
+          "premium": true,
+          "rewards": [
+            {
+              "id": "string",
+              "gameId": "string",
+              "battlepassId": "string",
+              "tokenId": "string",
+              "amount": 0,
+              "amountInDecimal": 0,
+              "createdAt": "2023-10-11T18:05:29.610Z",
+              "updatedAt": "2023-10-11T18:05:29.610Z"
+            }
+          ],
+          "completed": true
+        }
+      ]
+    }
+  ]
+}
+```
+
+# Getting A Temporary Unique Token For A Player (For redirection back to Whalepass)
+
+Request:
+```http
+GET https://api.whalepass.gg/players/{playerId}/auth
+```
+
+Expected Response: 
+```http
+{
+	"token": "string"
+}
+```
+
+> This token can be used to redirect the user to Whalepass where they can claim their account and view their onchain inventory
