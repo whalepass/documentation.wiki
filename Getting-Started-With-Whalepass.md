@@ -159,6 +159,98 @@ Expected Response:
 }
 ```
 
+# Getting Player Progress by Player Ids Search
+
+Request:
+```http
+GET https://api.whalepass.gg/players/progress
+{
+  "playerIds": ["string"]
+}
+```
+
+Expected Response:
+```http
+{
+  "progressList": [
+    {
+      "player": {
+        "id": "string",
+        "externalPlayerId": "string",
+        "gameId": "string",
+        "createdAt": "2023-10-17T16:33:28.271Z",
+        "updatedAt": "2023-10-17T16:33:28.271Z"
+      },
+      "battlepassProgress": [
+        {
+          "battlepassId": "string",
+          "currentExp": 0,
+          "lastCompletedLevel": 0,
+          "levels": [
+            {
+              "id": "string",
+              "battlepassId": "string",
+              "level": 0,
+              "expRequired": 0,
+              "active": true,
+              "freeTierRewards": [
+                {
+                  "id": "string",
+                  "gameId": "string",
+                  "battlepassId": "string",
+                  "tokenId": "string",
+                  "amount": 0,
+                  "amountInDecimal": 0,
+                  "createdAt": "2023-10-17T16:33:28.271Z",
+                  "updatedAt": "2023-10-17T16:33:28.271Z"
+                }
+              ],
+              "premiumTierRewards": [
+                {
+                  "id": "string",
+                  "gameId": "string",
+                  "battlepassId": "string",
+                  "tokenId": "string",
+                  "amount": 0,
+                  "amountInDecimal": 0,
+                  "createdAt": "2023-10-17T16:33:28.271Z",
+                  "updatedAt": "2023-10-17T16:33:28.271Z"
+                }
+              ],
+              "completed": true
+            }
+          ],
+          "challenges": [
+            {
+              "id": "string",
+              "battlepassId": "string",
+              "name": "string",
+              "startDate": "2023-10-17T16:33:28.271Z",
+              "endDate": "2023-10-17T16:33:28.271Z",
+              "active": true,
+              "premium": true,
+              "rewards": [
+                {
+                  "id": "string",
+                  "gameId": "string",
+                  "battlepassId": "string",
+                  "tokenId": "string",
+                  "amount": 0,
+                  "amountInDecimal": 0,
+                  "createdAt": "2023-10-17T16:33:28.271Z",
+                  "updatedAt": "2023-10-17T16:33:28.271Z"
+                }
+              ],
+              "completed": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
 # Getting A Temporary Unique Token For A Player (For redirection back to Whalepass)
 
 Request:
