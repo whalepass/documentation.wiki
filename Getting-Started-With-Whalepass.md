@@ -31,7 +31,7 @@ Must be added as a header `X-API-KEY`
 
 Request:
 ```http
-POST https://api.whalepass.gg/subscription
+POST https://api.whalepass.gg/subscriptions
 {
   "playerId": "string", 
   "battlepassId": "string" 
