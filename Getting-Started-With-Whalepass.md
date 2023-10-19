@@ -78,7 +78,7 @@ POST https://api.whalepass.gg/players/{playerId}/progress/challenge
 
 Request:
 ```http
-GET https://api.whalepass.gg/players/{playerId}/progress
+GET https://api.whalepass.gg/players/{playerId}/progress?battlepassId={battlepassId}
 ```
 
 Expected Response:
@@ -165,7 +165,8 @@ Request:
 ```http
 GET https://api.whalepass.gg/players/progress
 {
-  "playerIds": ["string"]
+  "playerIds": ["string"],
+  "battlepassId": string
 }
 ```
 
