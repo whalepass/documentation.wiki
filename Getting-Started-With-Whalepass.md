@@ -166,7 +166,7 @@ Request:
 GET https://api.whalepass.gg/players/progress
 {
   "playerIds": ["string"],
-  "battlepassId": string
+  "battlepassId": "string"
 }
 ```
 
