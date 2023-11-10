@@ -360,3 +360,17 @@ Expected Response:
   ]
 }
 ```
+
+# Getting A Redirection Link for Player Whalepass Account Connection
+
+Request:
+```http
+GET https://api.whalepass.gg/players/{playerId}/redirect?battlepassId={battlepassId}
+```
+
+Expected Response:
+```http
+{
+  "redirectionLink": "string"
+}
+```
