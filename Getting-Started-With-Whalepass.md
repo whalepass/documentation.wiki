@@ -266,21 +266,6 @@ Expected Response:
 }
 ```
 
-
-# Getting A Temporary Unique Token For A Player (For redirection back to Whalepass)
-
-Request:
-```http
-GET https://api.whalepass.gg/players/{playerId}/auth
-```
-
-Expected Response: 
-```http
-{
-	"token": "string"
-}
-```
-
 > This token can be used to redirect the user to Whalepass where they can claim their account and view their onchain inventory
 
 
