@@ -50,11 +50,16 @@ Expected Response:
 
 # Incrementing A Player's Experience Points
 
+This endpoint doesn't accept battlepassId in the request body anymore.
+It will work for the ACTIVE Battlepass of the game in the request body.
+
+To test specific DRAFT Battlepass, add X-Battlepass-Id header to request
+
 Request:
 ```http
 POST https://api.whalepass.gg/players/{playerId}/progress/exp
 {
-  "battlepassId": "string",
+  "gameId": "string",
   "additionalExp": 0
 }
 ```
@@ -63,11 +68,16 @@ POST https://api.whalepass.gg/players/{playerId}/progress/exp
 
 # Completing A Challenge For A Player
 
+This endpoint doesn't accept battlepassId in the request body anymore.
+It will work for the ACTIVE Battlepass of the game in the request body.
+
+To test specific DRAFT Battlepass, add X-Battlepass-Id header to request
+
 Request:
 ```http
 POST https://api.whalepass.gg/players/{playerId}/progress/challenge
 {
-  "battlepassId": "string",
+  "gameId": "string",
   "challengeId": "string"
 }
 ```
