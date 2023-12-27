@@ -413,7 +413,7 @@ Expected Response:
 
 Request:
 ```http
-GET https://api.whalepass.gg/players/{playerId}/redirect?battlepassId={battlepassId}
+GET https://api.whalepass.gg/players/{playerId}/redirect?gameId={gameId}
 ```
 
 Expected Response:
