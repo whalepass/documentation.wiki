@@ -27,24 +27,26 @@ Must be added as a header `X-API-KEY`
 
 
 
-## Subscribing A Player
+## Enrolling A Player for your game
 
 Request:
 ```http
-POST https://api.whalepass.gg/subscriptions
+POST https://api.whalepass.gg/enrollments
 {
   "playerId": "string", 
-  "battlepassId": "string" 
+  "gameId": "string" 
 }
 ```
 Expected Response:
 ```http
 {
   "id": "string",
-  "externalPlayerId": "string", 
+  "externalPlayerId": "string",
   "gameId": "string",
-  "createdAt": "2023-10-10T16:45:33.757Z",
-  "updatedAt": "2023-10-10T16:45:33.757Z"
+  "userId": "string",
+  "accountConnected": true,
+  "createdAt": "2023-12-26T13:05:17.428Z",
+  "updatedAt": "2023-12-26T13:05:17.428Z"
 }
 ```
 
