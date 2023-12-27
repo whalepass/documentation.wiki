@@ -156,9 +156,11 @@ Expected Response:
 
 # Getting Player's Progress
 
+To test specific DRAFT Battlepass, add X-Battlepass-Id header to request
+
 Request:
 ```http
-GET https://api.whalepass.gg/players/{playerId}/progress?battlepassId={battlepassId}
+GET https://api.whalepass.gg/players/{playerId}/progress?gameId={gameId}
 ```
 
 Expected Response:
@@ -168,85 +170,81 @@ Expected Response:
     "id": "string",
     "externalPlayerId": "string",
     "gameId": "string",
-    "createdAt": "2023-10-11T18:05:29.609Z",
-    "updatedAt": "2023-10-11T18:05:29.610Z"
+    "userId": "string",
+    "accountConnected": true,
+    "createdAt": "2023-12-27T10:58:40.064Z",
+    "updatedAt": "2023-12-27T10:58:40.064Z"
   },
-  "battlepassProgress": [
-    {
-      "battlepassId": "string",
-      "currentExp": 0,
-      "lastCompletedLevel": 0,
-      "levels": [
-        {
-          "id": "string",
-          "battlepassId": "string",
-          "level": 0,
-          "expRequired": 0,
-          "status": true,
-          "freeTierRewards": [
-            {
-              "id": "string",
-              "gameId": "string",
-              "battlepassId": "string",
-              "tokenId": "string",
-              "amount": 0,
-              "amountInDecimal": 0,
-              "createdAt": "2023-10-11T18:05:29.610Z",
-              "updatedAt": "2023-10-11T18:05:29.610Z"
-            }
-          ],
-          "premiumTierRewards": [
-            {
-              "id": "string",
-              "gameId": "string",
-              "battlepassId": "string",
-              "tokenId": "string",
-              "amount": 0,
-              "amountInDecimal": 0,
-              "createdAt": "2023-10-11T18:05:29.610Z",
-              "updatedAt": "2023-10-11T18:05:29.610Z"
-            }
-          ],
-          "completed": true
-        }
-      ],
-      "challenges": [
-        {
-          "id": "string",
-          "battlepassId": "string",
-          "name": "string",
-          "startDate": "2023-10-11T18:05:29.610Z",
-          "endDate": "2023-10-11T18:05:29.610Z",
-          "status": true,
-          "premium": true,
-          "rewards": [
-            {
-              "id": "string",
-              "gameId": "string",
-              "battlepassId": "string",
-              "tokenId": "string",
-              "amount": 0,
-              "amountInDecimal": 0,
-              "createdAt": "2023-10-11T18:05:29.610Z",
-              "updatedAt": "2023-10-11T18:05:29.610Z"
-            }
-          ],
-          "completed": true
-        }
-      ]
-    }
-  ]
+  "battlepassProgress": {
+    "battlepassId": "string",
+    "currentExp": 0,
+    "lastCompletedLevel": 0,
+    "levels": [
+      {
+        "id": "string",
+        "battlepassId": "string",
+        "level": 0,
+        "expRequired": 0,
+        "active": true,
+        "freeTierRewards": [
+          {
+            "id": "string",
+            "gameId": "string",
+            "battlepassId": "string",
+            "name": "string",
+            "amount": 0,
+            "amountInDecimal": 0
+          }
+        ],
+        "premiumTierRewards": [
+          {
+            "id": "string",
+            "gameId": "string",
+            "battlepassId": "string",
+            "name": "string",
+            "amount": 0,
+            "amountInDecimal": 0
+          }
+        ],
+        "completed": true
+      }
+    ],
+    "challenges": [
+      {
+        "id": "string",
+        "battlepassId": "string",
+        "name": "string",
+        "startDate": "2023-12-27T10:58:40.064Z",
+        "endDate": "2023-12-27T10:58:40.064Z",
+        "active": true,
+        "premium": true,
+        "rewards": [
+          {
+            "id": "string",
+            "gameId": "string",
+            "battlepassId": "string",
+            "name": "string",
+            "amount": 0,
+            "amountInDecimal": 0
+          }
+        ],
+        "completed": true
+      }
+    ]
+  }
 }
 ```
 
 # Getting Player Progress by Player Ids Search
+
+To test specific DRAFT Battlepass, add X-Battlepass-Id header to request
 
 Request:
 ```http
 GET https://api.whalepass.gg/players/progress
 {
   "playerIds": ["string"],
-  "battlepassId": "string"
+  "gameId": "string"
 }
 ```
 
@@ -259,74 +257,68 @@ Expected Response:
         "id": "string",
         "externalPlayerId": "string",
         "gameId": "string",
-        "createdAt": "2023-10-17T16:33:28.271Z",
-        "updatedAt": "2023-10-17T16:33:28.271Z"
+        "userId": "string",
+        "accountConnected": true,
+        "createdAt": "2023-12-27T10:59:15.390Z",
+        "updatedAt": "2023-12-27T10:59:15.390Z"
       },
-      "battlepassProgress": [
-        {
-          "battlepassId": "string",
-          "currentExp": 0,
-          "lastCompletedLevel": 0,
-          "levels": [
-            {
-              "id": "string",
-              "battlepassId": "string",
-              "level": 0,
-              "expRequired": 0,
-              "active": true,
-              "freeTierRewards": [
-                {
-                  "id": "string",
-                  "gameId": "string",
-                  "battlepassId": "string",
-                  "tokenId": "string",
-                  "amount": 0,
-                  "amountInDecimal": 0,
-                  "createdAt": "2023-10-17T16:33:28.271Z",
-                  "updatedAt": "2023-10-17T16:33:28.271Z"
-                }
-              ],
-              "premiumTierRewards": [
-                {
-                  "id": "string",
-                  "gameId": "string",
-                  "battlepassId": "string",
-                  "tokenId": "string",
-                  "amount": 0,
-                  "amountInDecimal": 0,
-                  "createdAt": "2023-10-17T16:33:28.271Z",
-                  "updatedAt": "2023-10-17T16:33:28.271Z"
-                }
-              ],
-              "completed": true
-            }
-          ],
-          "challenges": [
-            {
-              "id": "string",
-              "battlepassId": "string",
-              "name": "string",
-              "startDate": "2023-10-17T16:33:28.271Z",
-              "endDate": "2023-10-17T16:33:28.271Z",
-              "active": true,
-              "premium": true,
-              "rewards": [
-                {
-                  "id": "string",
-                  "gameId": "string",
-                  "battlepassId": "string",
-                  "tokenId": "string",
-                  "amount": 0,
-                  "amountInDecimal": 0,
-                  "createdAt": "2023-10-17T16:33:28.271Z",
-                  "updatedAt": "2023-10-17T16:33:28.271Z"
-                }
-              ],
-              "completed": true
-            }
-          ]
-        }
-      ]
+      "battlepassProgress": {
+        "battlepassId": "string",
+        "currentExp": 0,
+        "lastCompletedLevel": 0,
+        "levels": [
+          {
+            "id": "string",
+            "battlepassId": "string",
+            "level": 0,
+            "expRequired": 0,
+            "active": true,
+            "freeTierRewards": [
+              {
+                "id": "string",
+                "gameId": "string",
+                "battlepassId": "string",
+                "name": "string",
+                "amount": 0,
+                "amountInDecimal": 0
+              }
+            ],
+            "premiumTierRewards": [
+              {
+                "id": "string",
+                "gameId": "string",
+                "battlepassId": "string",
+                "name": "string",
+                "amount": 0,
+                "amountInDecimal": 0
+              }
+            ],
+            "completed": true
+          }
+        ],
+        "challenges": [
+          {
+            "id": "string",
+            "battlepassId": "string",
+            "name": "string",
+            "startDate": "2023-12-27T10:59:15.390Z",
+            "endDate": "2023-12-27T10:59:15.390Z",
+            "active": true,
+            "premium": true,
+            "rewards": [
+              {
+                "id": "string",
+                "gameId": "string",
+                "battlepassId": "string",
+                "name": "string",
+                "amount": 0,
+                "amountInDecimal": 0
+              }
+            ],
+            "completed": true
+          }
+        ]
+      }
     }
   ]
 }
