@@ -2,7 +2,7 @@
 
 ![Whalepass.gg](https://i.imgur.com/zwUqWaS.png)
 
-[☞Getting Started With Whalepass☜](https://github.com/whalepass/documentation/wiki/Getting-Started-With-Whalepass)
+[☞Getting Started With Whalepass☜](https://docs.whalepass.gg/)
 
 
 If you have any questions, comments or feedback the following avenues are available:
