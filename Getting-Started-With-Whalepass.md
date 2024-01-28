@@ -1,7 +1,14 @@
 # Getting Started With Whalepass
 
+| ⚠️ Warning                                                         |
+|--------------------------------------------------------------------|
+|THIS PAGE IS DEPRECATED! PLEASE USE [THIS LINK INSTEAD](https://docs.whalepass.gg/)|
+
 ![Whalepass.gg](https://i.imgur.com/zwUqWaS.png)
 
+| ⚠️ Warning                                                         |
+|--------------------------------------------------------------------|
+|THIS PAGE IS DEPRECATED! PLEASE USE [THIS LINK INSTEAD](https://docs.whalepass.gg/)|
 
 The Whalepass API is designed with a RESTful architecture, featuring resource-oriented URLs that are predictable, accepting JSON requests and delivering JSON responses, while also utilizing standard HTTP response codes, authentication mechanisms, and verbs.
 
